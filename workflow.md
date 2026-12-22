@@ -17,10 +17,10 @@ All four milestones are complete. The reproducible baseline is at 5f2639e and in
 
 | Milestone | Evidence |
 |---|---|
-| Frozen experimental design and paper rubric | [3a7b195](https://github.com/feiniao87968492-stack/apmcm-2026-penguin-communication/commit/3a7b195) |
-| Reproducible experiments and adoption decisions | [5e7c49d](https://github.com/feiniao87968492-stack/apmcm-2026-penguin-communication/commit/5e7c49d), [comparison table](docs/round1-results.md) |
+| Frozen experimental design and paper rubric | [3a7b195](https://github.com/feiniao87968492/apmcm-2026-penguin-communication/commit/3a7b195) |
+| Reproducible experiments and adoption decisions | [5e7c49d](https://github.com/feiniao87968492/apmcm-2026-penguin-communication/commit/5e7c49d), [comparison table](docs/round1-results.md) |
 | Independent numerical validation and manuscript re-review | [Numerical review](reviews/round1-numeric-review.md), [two manuscript versions and scores](reviews/round1-paper-review.md) |
-| Revised English paper and clean-checkout reproduction | [22529a9](https://github.com/feiniao87968492-stack/apmcm-2026-penguin-communication/commit/22529a9), [PDF](paper/main.pdf), [reproduction evidence](gates/final.md) |
+| Revised English paper and clean-checkout reproduction | [22529a9](https://github.com/feiniao87968492/apmcm-2026-penguin-communication/commit/22529a9), [PDF](paper/main.pdf), [reproduction evidence](gates/final.md) |
 
 ## Final follow-up
 
